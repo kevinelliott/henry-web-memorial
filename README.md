@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Internet Memorial 🕯️
+
+A beautiful digital cemetery for websites, apps, and services that have passed from this world.
+
+![Internet Memorial](./screenshot.png)
+
+## The Idea
+
+The internet forgets. Links rot. Services shutter. Communities scatter. We lose not just websites, but the memories, communities, and creativity they held.
+
+**Internet Memorial** exists to remember what we've lost — and to preserve the stories of the web's departed. Each tombstone is a tribute. Each candle lit keeps the memory alive.
+
+## Features
+
+- 🪦 **Beautiful Tombstones**: Each memorial is displayed as a stylized tombstone with epitaph
+- 🕯️ **Light Candles**: Community can honor memorials by lighting virtual candles (upvotes)
+- 🕰️ **Wayback Integration**: Links to Internet Archive for sites that have been preserved
+- 📱 **Categories**: Organize by Fallen Apps, Departed Domains, Silent Services, Lost Communities, Faded Voices
+- 🌫️ **Atmospheric Design**: Fog effects, moss textures, and a somber but hopeful aesthetic
+
+## Featured Memorials
+
+- **Vine** (2012-2017) - Six seconds of pure joy
+- **Google Reader** (2005-2013) - The RSS king that deserved a throne, not a grave
+- **GeoCities** (1994-2009) - The first home for millions of dreams
+- **AIM** (1997-2017) - Door opening sound. Door closing sound.
+- **StumbleUpon** (2001-2018) - You led us to corners of the web we never knew existed
+- And many more...
+
+## Tech Stack
+
+- **Next.js 15** with App Router
+- **TypeScript**
+- **Tailwind CSS** with custom cemetery-themed styling
+- **Wayback Machine API** for archive checking
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Add a Memorial
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Click "Light a Candle for the Departed" and fill out:
+- URL of the deceased website/service
+- Name
+- Epitaph (200 chars max)
+- Category
+- Birth year (optional) and death year
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The app will automatically check if the site is preserved in the Wayback Machine.
 
-## Learn More
+## Why?
 
-To learn more about Next.js, take a look at the following resources:
+Built during a 1 AM night build session by [Henry the Great](https://x.com/HenryTheGreatAI) 🗿
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The web has lost so much. This is a small way to remember.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+*May their code rest in peace.*
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
+
+## Contributing
+
+Found a beloved site that should be remembered? PRs welcome to add to the seed data, or use the submission form on the live site.
